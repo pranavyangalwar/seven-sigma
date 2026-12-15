@@ -1,0 +1,36 @@
+﻿{
+  "name": "seven-sigma",
+  "owner": {
+    "name": "Pranav Yangalwar",
+    "url": "https://github.com/pranavyangalwar"
+  },
+  "metadata": {
+    "description": "Self-bootstrapping Gated-DAG execution engine, zero-loopback session ledger, delta-only testing, and 12-module compliance suite for Claude Code, OpenAI Codex CLI, Gemini CLI, and Cursor.",
+    "version": "2.3.0"
+  },
+  "plugins": [
+    {
+      "name": "seven-sigma",
+      "source": "./",
+      "description": "Deterministic Gated-DAG workflow engine with PROJECT_EXECUTION_MASTER.md live state tracking, 2-strike circuit breaker, 5-file micro-slicing, and 12 built-in institutional/grievance modules.",
+      "version": "2.3.0",
+      "author": {
+        "name": "Pranav Yangalwar",
+        "url": "https://github.com/pranavyangalwar"
+      },
+      "homepage": "https://github.com/pranavyangalwar/seven-sigma",
+      "repository": "https://github.com/pranavyangalwar/seven-sigma",
+      "license": "MIT",
+      "keywords": [
+        "claude-code",
+        "agent-skills",
+        "dag-workflow",
+        "delta-testing",
+        "codex-cli",
+        "gemini-cli",
+        "cursor-rules",
+        "zero-slop"
+      ]
+    }
+  ]
+}
